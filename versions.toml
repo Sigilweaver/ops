@@ -102,7 +102,7 @@ pypi_version = "2.0.0"
 [formats.openyxdb]
 repo = "Sigilweaver/OpenYXDB"
 pypi = "openyxdb"
-pypi_version = "2.0.0"
+pypi_version = "2.0.1"
 
 [formats.openqbw]
 repo = "Sigilweaver/OpenQBW"
@@ -123,9 +123,9 @@ cli_version = "0.3.0"
 [formats.sigilyx]
 repo = "Sigilweaver/SigilYX"
 crate = "sigilyx"
-crates_version = "0.4.2"
+crates_version = "0.5.0"
 pypi = "sigilyx"
-pypi_version = "0.4.2"
+pypi_version = "0.5.0"
 
 # --------------------------------------------------------------------------
 # Scientific / bioinformatics
