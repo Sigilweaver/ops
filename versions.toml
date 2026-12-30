@@ -31,9 +31,9 @@ pypi_version = "3.0.0"
 [mass_spectrometry.openmassspec-core]
 repo = "Sigilweaver/OpenMassSpecCore"
 crate = "openmassspec-core"
-crates_version = "4.0.0"
+crates_version = "4.1.0"
 arrow_crate = "openmassspec-arrow"
-arrow_version = "4.0.0"
+arrow_version = "4.0.1"
 
 [mass_spectrometry.openaraw]
 repo = "Sigilweaver/OpenARaw"
