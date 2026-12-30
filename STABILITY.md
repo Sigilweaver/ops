@@ -53,6 +53,9 @@ These ship in minor or patch releases:
   published version. An unplanned break fails the pull request.
 - Python: a public name is deprecated (with a `DeprecationWarning`) for
   at least one minor release before it is removed in a breaking release.
+- Breaking releases are avoided. A new major version (or a new minor
+  version for a 0.x crate) ships only when a fix or a needed feature cannot
+  be made compatibly.
 - Breaking changes are collected and released together. Each breaking
   release lists every change in the CHANGELOG and, when users need to edit
   more than a few lines, ships a `MIGRATING-<version>.md`.
@@ -60,6 +63,8 @@ These ship in minor or patch releases:
 ## 1.0
 
 A crate reaching 1.0 is a commitment to this policy, not a claim that
-every file decodes correctly. Each reader's README keeps a current "Known
-issues and gaps" section covering instrument and mode coverage and
-measured m/z accuracy.
+every file decodes correctly. Each reader keeps a current
+`KNOWN_ISSUES.md` covering instrument and mode coverage and measured m/z
+accuracy. Its README has a short Status section that says how mature the
+reader is, links to that file, and names any problem that can silently give
+wrong data.
