@@ -21,12 +21,12 @@
 [mass_spectrometry.openmassspec]
 repo = "Sigilweaver/OpenMassSpec"
 crate = "openmassspec-io"
-crates_version = "3.0.0"
+crates_version = "3.1.0"
 cli_crate = "openmassspec-io-cli"
-cli_version = "3.0.0"
+cli_version = "3.1.0"
 cli_status = "unpublished"
 pypi = "openmassspec"
-pypi_version = "3.0.0"
+pypi_version = "3.1.0"
 
 [mass_spectrometry.openmassspec-core]
 repo = "Sigilweaver/OpenMassSpecCore"
@@ -38,9 +38,9 @@ arrow_version = "4.0.1"
 [mass_spectrometry.openaraw]
 repo = "Sigilweaver/OpenARaw"
 crate = "openaraw"
-crates_version = "2.0.0"
+crates_version = "2.1.0"
 pypi = "openaraw"
-pypi_version = "2.0.0"
+pypi_version = "2.1.0"
 
 [mass_spectrometry.opensxraw]
 repo = "Sigilweaver/OpenSXRaw"
@@ -52,9 +52,9 @@ pypi_version = "0.5.0"
 [mass_spectrometry.opentfraw]
 repo = "Sigilweaver/OpenTFRaw"
 crate = "opentfraw"
-crates_version = "4.0.0"
+crates_version = "4.1.0"
 pypi = "opentfraw"
-pypi_version = "4.0.0"
+pypi_version = "4.1.0"
 
 [mass_spectrometry.OpenTimsTDF]
 repo = "Sigilweaver/OpenTimsTDF"
